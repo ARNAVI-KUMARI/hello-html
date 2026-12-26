@@ -44,24 +44,6 @@ hands-on practice, exercises, and mini projects.
 - Restaurant Menu
 - Personal Portfolio Page
 
-## Repository Structure
-
-Planned organization as the repository grows:
-
-```text
-html-learning-journey/
-├── 01-html-basics/
-├── 02-text-formatting/
-├── 03-links-and-images/
-├── 04-lists/
-├── 05-tables/
-├── 06-forms/
-├── 07-semantic-html/
-├── 08-multimedia/
-├── 09-mini-projects/
-└── README.md
-```
-
 ## Progress
 
 Currently learning HTML fundamentals.
